@@ -355,7 +355,7 @@ runs:
 
     - if: ${{ runner.os == 'windows' }}
       name: Set up MSYS2
-      uses: msys2/setup-msys2@v2
+      uses: msys2/setup-msys2@v2.34.0
       with:
         msystem: UCRT64
         update: true
